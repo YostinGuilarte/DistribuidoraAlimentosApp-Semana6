@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Permisos necesarios para Firebase y GPS -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="Distribuidora Alimentos"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.YGARadianes">
+
+        <!-- LoginActivity: pantalla inicial de la app -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="true"
+            android:label="Login"
+            android:theme="@style/Theme.YGARadianes">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- MenuActivity: se abre tras login exitoso -->
+        <activity
+            android:name=".MenuActivity"
+            android:exported="false"
+            android:label="Menú"
+            android:theme="@style/Theme.YGARadianes" />
+
+        <!-- MainActivity: se mantiene para no romper el proyecto -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"
+            android:label="YGARadianes"
+            android:theme="@style/Theme.YGARadianes" />
+
+    </application>
+
+</manifest>

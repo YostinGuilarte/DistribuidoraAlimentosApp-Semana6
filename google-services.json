@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "268885559484",
+    "firebase_url": "https://distribuidoraalimentosap-b4e3b-default-rtdb.firebaseio.com",
+    "project_id": "distribuidoraalimentosap-b4e3b",
+    "storage_bucket": "distribuidoraalimentosap-b4e3b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:268885559484:android:798056b0032fc429c2e8b9",
+        "android_client_info": {
+          "package_name": "com.yga.conversor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC61MhYOi4ptj342UMZYOiI5H5MnswQ3sg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
